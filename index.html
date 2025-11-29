@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+  </head>
+
+  <body>
+    <!-- ============ NAVBAR (Requirement 1) ============ -->
+    <header>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- ============ HOME SECTION ============ -->
+    <main id="home">
+      <section>
+        <h1>Welcome to My Portfolio</h1>
+        <p>
+          Hello! My name is <strong>Azra Said</strong>, and this is my portfolio
+          web page.
+        </p>
+
+        <!-- Video Requirement -->
+        <video width="320" controls autoplay muted>
+          <source src="video.mp4" type="video/mp4" />
+        </video>
+      </section>
+
+      <!-- ============ ABOUT SECTION (Requirement 2) ============ -->
+      <section id="about">
+        <h2>About Me</h2>
+        <p>
+          I am learning software development and building projects as part of my
+          training.
+        </p>
+
+        <!-- List Requirement -->
+        <h3>Skills</h3>
+        <ul>
+          <li>HTML</li>
+          <li>Git and GitHub</li>
+          <li>Creativity</li>
+          <li>Teamwork</li>
+          <li>Problem Solving</li>
+        </ul>
+
+        <!-- Picture Requirement -->
+        <img src="my picture.jpg" alt="Azra's picture" width="200" />
+      </section>
+
+      <!-- ============ WORK SECTION (Requirement 2) ============ -->
+      <section id="work">
+        <h2>My Work</h2>
+        <p>A few examples of things I've worked on:</p>
+
+        <!-- Table Requirement -->
+        <table border="1">
+          <tr>
+            <th>Project</th>
+            <th>Description</th>
+          </tr>
+          <tr>
+            <td>Portfolio Page</td>
+            <td>My personal web page built using HTML.</td>
+          </tr>
+          <tr>
+            <td>Git Checkpoint</td>
+            <td>Learned how to use Git and GitHub.</td>
+          </tr>
+        </table>
+
+        <!-- Audio Requirement -->
+        <audio controls>
+          <source src="natural.mp3" type="audio/mpeg" />
+        </audio>
+      </section>
+
+      <!-- ============ RESUME SECTION (Requirement 2) ============ -->
+      <section id="resume">
+        <h2>Resume</h2>
+        <p>You can download my resume below:</p>
+
+        <!-- Local Link Requirement -->
+        <a href="Azra_Said_Resume.pdf" download>Download Resume</a>
+      </section>
+
+      <!-- ============ CONTACT SECTION (Requirement 2 + Form) ============ -->
+      <section id="contact">
+        <h2>Contact Me</h2>
+
+        <!-- Form Requirement -->
+        <form>
+          <label for="name">Name:</label><br />
+          <input type="text" id="name" required /><br /><br />
+
+          <label for="email">Email:</label><br />
+          <input type="email" id="email" required /><br /><br />
+
+          <label for="message">Message:</label><br />
+          <textarea id="message" rows="4" required></textarea><br /><br />
+
+          <button type="submit">Send Message</button>
+        </form>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER (Requirement 3) ============ -->
+    <footer>
+      <p>© 2025 Azra Said. All Rights Reserved.</p>
+    </footer>
+  </body>
+</html>
