@@ -4,87 +4,144 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
   </head>
 
   <body>
-    <!-- ============ NAVBAR (Requirement 1) ============ -->
+    <!-- ============ NAVBAR ============ -->
     <header>
-      <nav>
+      <nav class="navbar">
         <ul>
-          <li><a href="#home">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#work">Work</a></li>
-          <li><a href="#resume">Resume</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="#home" class="navlink">Home</a></li>
+          <li><a href="#about" class="navlink">About</a></li>
+          <li><a href="#work" class="navlink">Work</a></li>
+          <li><a href="#resume" class="navlink">Resume</a></li>
+          <li><a href="#contact" class="navlink">Contact</a></li>
         </ul>
       </nav>
     </header>
 
-    <!-- ============ HOME SECTION ============ -->
-    <main id="home">
-      <section>
-        <h1>Welcome to My Portfolio</h1>
-        <p>
-          Hello! My name is <strong>Azra Said</strong>, and this is my portfolio
-          web page.
-        </p>
+    <main>
+      <!-- ============ HOME SECTION ============ -->
+      <div class="home" id="home">
+        <div class="image-container">
+          <img src="my-picture.jpg" alt="Azra's picture" />
+        </div>
 
-        <!-- Video Requirement -->
-        <video width="320" controls autoplay muted>
-          <source src="video.mp4" type="video/mp4" />
-        </video>
+        <div class="home-text">
+          <h1 class="home-title">Hi, I'm Azra</h1>
+          <h2 class="home-subtitle">Aspiring Developer</h2>
+          <p class="home-description">
+            I love building elegant, minimalist designs and creative digital
+            experiences.
+          </p>
+        </div>
+
+        <!-- Video (nicely styled) -->
+        <div class="home-video">
+          <video controls muted>
+            <source src="video.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+      </div>
+
+      <!-- ============ ABOUT SECTION ============ -->
+      <section class="about" id="about">
+        <div class="about-container">
+          <h2 class="about-title">My Story</h2>
+
+          <div class="about-text">
+            <p>
+              My journey into software development has been a meaningful
+              transition, one rooted in curiosity and the desire to create. I
+              have always been a creative person at heart, and discovering tech
+              gave me a new way to express that creativity through building
+              digital experiences.
+            </p>
+
+            <p>
+              What excites me most is the process of building — watching ideas
+              turn into real, interactive projects. Each step forward reminds me
+              that growth is not about perfection, but about consistency,
+              passion, and learning something new every day.
+            </p>
+          </div>
+
+          <div class="about-skills">
+            <h3>Current Skills</h3>
+            <ul>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>Git & GitHub</li>
+              <li>Creative Design</li>
+              <li>Problem Solving</li>
+            </ul>
+          </div>
+        </div>
       </section>
 
-      <!-- ============ ABOUT SECTION (Requirement 2) ============ -->
-      <section id="about">
-        <h2>About Me</h2>
-        <p>
-          I am learning software development and building projects as part of my
-          training.
-        </p>
+      <!-- ============ WORK SECTION ============ -->
+      <section class="work" id="work">
+        <div class="work-container">
+          <h2 class="work-title">My Work</h2>
 
-        <!-- List Requirement -->
-        <h3>Skills</h3>
-        <ul>
-          <li>HTML</li>
-          <li>Git and GitHub</li>
-          <li>Creativity</li>
-          <li>Teamwork</li>
-          <li>Problem Solving</li>
-        </ul>
+          <p class="work-intro">
+            Here are a few projects that represent my learning journey so far.
+            Each one reflects my growth, creativity, and excitement for
+            building.
+          </p>
 
-        <!-- Picture Requirement -->
-        <img src="my picture.jpg" alt="Azra's picture" width="200" />
+          <div class="work-cards">
+            <!-- Project 1 -->
+            <div class="work-card">
+              <h3>Personal Portfolio</h3>
+              <p>
+                A clean and elegant portfolio website built using HTML and CSS
+                to showcase my journey into tech.
+              </p>
+              <a href="#" class="work-link">View Project</a>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="work-card">
+              <h3>Restaurant Menu Page</h3>
+              <p>
+                A fictional restaurant menu webpage built with HTML lists,
+                links, structure, and styling.
+              </p>
+              <a href="#" class="work-link">View Project</a>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="work-card">
+              <h3>Git & GitHub Practice</h3>
+              <p>
+                A project focused on learning version control, commits,
+                repositories, and pushing to GitHub.
+              </p>
+              <a href="#" class="work-link">View Project</a>
+            </div>
+          </div>
+        </div>
       </section>
 
-      <!-- ============ WORK SECTION (Requirement 2) ============ -->
-      <section id="work">
-        <h2>My Work</h2>
-        <p>A few examples of things I've worked on:</p>
-
-        <!-- Table Requirement -->
-        <table border="1">
-          <tr>
-            <th>Project</th>
-            <th>Description</th>
-          </tr>
-          <tr>
-            <td>Portfolio Page</td>
-            <td>My personal web page built using HTML.</td>
-          </tr>
-          <tr>
-            <td>Git Checkpoint</td>
-            <td>Learned how to use Git and GitHub.</td>
-          </tr>
-        </table>
-
-        <!-- Audio Requirement -->
+      <!-- ============ AUDIO SECTION ============ -->
+      <section class="audio-section">
         <audio controls>
           <source src="natural.mp3" type="audio/mpeg" />
+          Your browser does not support the audio element.
         </audio>
       </section>
 
-      <!-- ============ RESUME SECTION (Requirement 2) ============ -->
+      <!-- ============ RESUME SECTION ============ -->
       <section id="resume">
         <h2>Resume</h2>
         <p>You can download my resume below:</p>
@@ -93,29 +150,35 @@
         <a href="Azra_Said_Resume.pdf" download>Download Resume</a>
       </section>
 
-      <!-- ============ CONTACT SECTION (Requirement 2 + Form) ============ -->
+      <!-- ============ CONTACT SECTION ============ -->
       <section id="contact">
         <h2>Contact Me</h2>
 
         <!-- Form Requirement -->
-        <form>
-          <label for="name">Name:</label><br />
-          <input type="text" id="name" required /><br /><br />
+        <form action="#" method="post">
+          <label for="name">Name:</label>
+          <input type="text" id="name" required />
 
-          <label for="email">Email:</label><br />
-          <input type="email" id="email" required /><br /><br />
+          <label for="email">Email:</label>
+          <input type="email" id="email" required />
 
-          <label for="message">Message:</label><br />
-          <textarea id="message" rows="4" required></textarea><br /><br />
+          <label for="message">Message:</label>
+          <textarea id="message" rows="4" required></textarea>
 
           <button type="submit">Send Message</button>
         </form>
       </section>
     </main>
 
-    <!-- ============ FOOTER (Requirement 3) ============ -->
-    <footer>
-      <p>© 2025 Azra Said. All Rights Reserved.</p>
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+      <div class="footer-links">
+        <a href="https://instagram.com" target="_blank">Instagram</a>
+        <a href="https://github.com" target="_blank">GitHub</a>
+        <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+      </div>
+
+      <p class="footer-text">© 2025 Azra Said. All Rights Reserved.</p>
     </footer>
   </body>
 </html>

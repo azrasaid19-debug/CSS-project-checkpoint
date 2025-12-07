@@ -1,0 +1,382 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+/* NAV BAR STYLING */
+
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  /* border: solid 1px black; */
+  padding: 40px;
+  font-size: 30px;
+  background-color: #d8c6ae;
+  box-shadow: 4px 3px 10px rgba(0, 0, 0, 0.4);
+  border-radius: 8px;
+}
+
+/* NAV LINK STYLING */
+
+li {
+  list-style: none;
+}
+
+.navlink {
+  color: #374b30;
+  font-weight: 500;
+  transition: all 0.3s ease-in-out;
+  text-decoration: none;
+}
+
+.navlink:hover {
+  background-color: #f8efe5;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+/* HOME PAGE STYLING */
+
+.home {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  /* border: solid 1px brown; */
+  padding: 40px;
+  background-color: #f7eddf;
+  box-shadow: 4px 3px 10px rgba(0, 0, 0, 0.25);
+  border-radius: 8px;
+}
+
+/* IMAGE LEFT */
+
+.image-container {
+  padding: 30px;
+}
+
+img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 4px 3px 10px rgba(134, 141, 137, 0.5);
+}
+
+/* HOME TEXT RIGHT */
+
+.home-text {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.home-title {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+  font-size: 45px;
+  color: #5e4631;
+}
+
+.home-subtitle {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+  font-size: 30px;
+  color: #374b30;
+}
+
+.home-description {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: italic;
+  font-variation-settings: "wdth" 100;
+  font-size: 25px;
+  color: #5e4631;
+}
+
+/* HOME VIDEO */
+
+.home-video video {
+  width: 220px;
+  border-radius: 12px;
+  box-shadow: 4px 3px 10px rgba(0, 0, 0, 0.25);
+}
+
+/* ABOUT / MY STORY SECTION */
+
+.about {
+  background-color: #f7eddf;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.about-container {
+  max-width: 800px;
+  width: 100%;
+  text-align: left;
+}
+
+.about-title {
+  font-family: "Roboto", sans-serif;
+  font-size: 36px;
+  font-weight: 600;
+  color: #374b30;
+  margin-bottom: 25px;
+}
+
+.about-text p {
+  font-family: "Roboto", sans-serif;
+  font-size: 18px;
+  line-height: 1.8;
+  color: #5e4631;
+  margin-bottom: 20px;
+}
+
+.about-skills h3 {
+  font-family: "Roboto", sans-serif;
+  font-size: 22px;
+  font-weight: 500;
+  color: #374b30;
+  margin-top: 30px;
+  margin-bottom: 15px;
+}
+
+.about-skills ul {
+  list-style: none;
+  padding-left: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.about-skills li {
+  background-color: #e0d2bc;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+  color: #374b30;
+}
+
+/* MY WORK SECTION */
+
+.work {
+  background-color: #d8c6ae;
+  padding: 70px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.work-container {
+  max-width: 900px;
+  width: 100%;
+  text-align: left;
+}
+
+.work-title {
+  font-family: "Roboto", sans-serif;
+  font-size: 36px;
+  font-weight: 600;
+  color: #374b30;
+  margin-bottom: 20px;
+}
+
+.work-intro {
+  font-family: "Roboto", sans-serif;
+  font-size: 18px;
+  color: #5e4631;
+  line-height: 1.7;
+  margin-bottom: 40px;
+}
+
+.work-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.work-card {
+  background-color: #f7eddf;
+  padding: 25px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 270px;
+  box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.work-card h3 {
+  font-family: "Roboto", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: #374b30;
+  margin-bottom: 10px;
+}
+
+.work-card p {
+  font-family: "Roboto", sans-serif;
+  font-size: 15px;
+  color: #5e4631;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.work-link {
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+  color: #374b30;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.work-link:hover {
+  text-decoration: underline;
+}
+
+/* AUDIO SECTION */
+
+.audio-section {
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  background-color: #f7eddf;
+}
+
+/* RESUME SECTION */
+
+#resume {
+  background-color: #f7eddf;
+  padding: 70px 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+#resume h2 {
+  font-family: "Roboto", sans-serif;
+  font-size: 32px;
+  color: #374b30;
+}
+
+#resume p {
+  font-family: "Roboto", sans-serif;
+  font-size: 18px;
+  color: #5e4631;
+}
+
+#resume a {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #374b30;
+  color: #f8efe5;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+/* CONTACT SECTION */
+
+#contact {
+  background-color: #d8c6ae;
+  padding: 80px 20px;
+}
+
+#contact h2 {
+  font-family: "Roboto", sans-serif;
+  font-size: 32px;
+  color: #374b30;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+#contact form {
+  width: 100%;
+  max-width: 500px;
+  background-color: #f7eddf;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin: 0 auto;
+}
+
+#contact label {
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  color: #374b30;
+}
+
+#contact input,
+#contact textarea {
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-family: "Roboto", sans-serif;
+}
+
+#contact button {
+  background-color: #374b30;
+  color: #f8efe5;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  margin-top: 10px;
+}
+
+/* FOOTER STYLING (YOUR ORIGINAL DESIGN) */
+
+.footer {
+  background-color: #374b30;
+  text-align: center;
+  padding: 30px;
+  color: rgb(252, 248, 243);
+  box-shadow: 4px 3px 10px rgba(134, 141, 137, 0.5);
+  border-radius: 8px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-style: italic;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #f8efe5;
+  padding: 10px;
+}
+
+.footer-links a:hover {
+  background-color: #b4b9b3a8;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.footer-text {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-variation-settings: "wdth" 100;
+  font-size: 20px;
+  color: #f8efe5;
+}
